@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dera Mandi - Authentic Mandi Cuisine</title>
+    <meta name="description"
+        content="Experience the authentic taste of traditional Mandi cuisine. Specializing in Mutton, Chicken, Fish Mandi and more.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background Patterns -->
+    <div class="pattern-overlay"></div>
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="logo.jpg" alt="Mandi Cuisine Logo" class="logo">
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#specialties" class="nav-link">Specialties</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-up">
+                <h1 class="hero-title">
+                    <span class="arabic-text">ديرا مندي</span>
+                    <span class="english-text">Dera Mandi</span>
+                </h1>
+                <p class="hero-subtitle">Specialist of Authentic Mandi Cuisine</p>
+                <p class="hero-description">Experience the rich flavors of traditional Arabic Mandi, prepared with the
+                    finest ingredients and authentic recipes passed down through generations.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">
+                        <span>Explore Menu</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Reserve Table</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <div class="image-decorative-frame">
+                    <img src="menu.jpg" alt="Dera Mandi Menu" class="floating-image">
+                    <div class="image-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">Our Story</span>
+                <h2 class="section-title">Authentic Mandi Experience</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p class="about-intro">At Dera Mandi, we bring you the authentic taste of traditional Arabic Mandi
+                        cuisine. Our chefs masterfully prepare each dish using time-honored techniques and the finest
+                        ingredients.</p>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">🔥</div>
+                            <h3>Traditional Cooking</h3>
+                            <p>Slow-cooked in underground ovens</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">⭐</div>
+                            <h3>Premium Quality</h3>
+                            <p>Only the finest meats and spices</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">👨‍🍳</div>
+                            <h3>Expert Chefs</h3>
+                            <p>Years of culinary expertise</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🌟</div>
+                            <h3>Authentic Recipes</h3>
+                            <p>Traditional family recipes</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <div class="image-stack">
+                        <div class="stack-item stack-item-1">
+                            <img src="logo.jpg" alt="Mandi Cuisine">
+                        </div>
+                        <div class="decorative-element"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">Our Menu</span>
+                <h2 class="section-title">Main Menu</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="menu-grid">
+                <!-- Mutton Mandi -->
+                <div class="menu-item" data-aos="zoom-in">
+                    <div class="menu-item-inner">
+                        <div class="menu-item-header">
+                            <div class="menu-icon">🥩</div>
+                            <h3>Mutton Mandi</h3>
+                        </div>
+                        <p class="menu-description">Tender mutton cooked to perfection with aromatic spices and basmati
+                            rice</p>
+                        <div class="menu-pricing">
+                            <span class="price">Rs 4000</span>
+                            <span class="unit">Per Kg</span>
+                        </div>
+                        <div class="menu-item-overlay"></div>
+                    </div>
+                </div>
+
+                <!-- Chicken Mandi -->
+                <div class="menu-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="menu-item-inner">
+                        <div class="menu-item-header">
+                            <div class="menu-icon">🍗</div>
+                            <h3>Chicken Mandi</h3>
+                        </div>
+                        <p class="menu-description">Succulent chicken marinated in traditional spices, slow-cooked to
+                            perfection</p>
+                        <div class="menu-pricing">
+                            <div class="price-options">
+                                <div>
+                                    <span class="price">Rs 2500</span>
+                                    <span class="unit">Full</span>
+                                </div>
+                                <div>
+                                    <span class="price">Rs 1500</span>
+                                    <span class="unit">Half</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-item-overlay"></div>
+                    </div>
+                </div>
+
+                <!-- Fish Mandi -->
+                <div class="menu-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="menu-item-inner">
+                        <div class="menu-item-header">
+                            <div class="menu-icon">🐟</div>
+                            <h3>Fish Mandi</h3>
+                        </div>
+                        <p class="menu-description">Fresh fish prepared with authentic mandi spices and herbs</p>
+                        <div class="menu-pricing">
+                            <span class="price">Rs 3000</span>
+                            <span class="unit">Per Kg</span>
+                        </div>
+                        <div class="menu-item-overlay"></div>
+                    </div>
+                </div>
+
+                <!-- Mandi 3 in 1 Plater -->
+                <div class="menu-item featured" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="menu-item-inner">
+                        <div class="menu-item-header">
+                            <div class="menu-icon">🍽️</div>
+                            <h3>Mandi 3 in 1 Plater</h3>
+                        </div>
+                        <p class="menu-description">A grand combination of mutton, chicken, and fish - perfect for
+                            sharing</p>
+                        <div class="menu-pricing">
+                            <span class="price">Rs 8000</span>
+                            <span class="unit">Per Kg</span>
+                        </div>
+                        <div class="menu-item-overlay"></div>
+                    </div>
+                </div>
+
+                <!-- Salim Bakra Mandi -->
+                <div class="menu-item" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="menu-item-inner">
+                        <div class="menu-item-header">
+                            <div class="menu-icon">🐐</div>
+                            <h3>Salim Bakra Mandi</h3>
+                        </div>
+                        <p class="menu-description">Premium whole goat mandi - our signature specialty</p>
+                        <div class="menu-pricing">
+                            <span class="price">Rs 25000</span>
+                            <span class="unit">Whole</span>
+                        </div>
+                        <div class="menu-item-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beverages Section -->
+    <section class="beverages" id="beverages">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">Refresh Yourself</span>
+                <h2 class="section-title">Beverages</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="beverages-grid">
+                <div class="beverage-item" data-aos="fade-up">
+                    <div class="beverage-icon">🍵</div>
+                    <h4>Green Tea</h4>
+                    <p class="beverage-price">Rs 99</p>
+                </div>
+                <div class="beverage-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="beverage-icon">🍹</div>
+                    <h4>Mint Margarita</h4>
+                    <p class="beverage-price">Rs 299</p>
+                </div>
+                <div class="beverage-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="beverage-icon">🥤</div>
+                    <h4>Soft Drink 1.5L</h4>
+                    <p class="beverage-price">Rs 229</p>
+                </div>
+                <div class="beverage-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="beverage-icon">🥤</div>
+                    <h4>Soft Drink 350ml</h4>
+                    <p class="beverage-price">Rs 99</p>
+                </div>
+                <div class="beverage-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="beverage-icon">💧</div>
+                    <h4>Plain Water 1.5L</h4>
+                    <p class="beverage-price">Rs 149</p>
+                </div>
+                <div class="beverage-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="beverage-icon">💧</div>
+                    <h4>Plain Water 500ml</h4>
+                    <p class="beverage-price">Rs 99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section class="specialties" id="specialties">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">What Makes Us Special</span>
+                <h2 class="section-title">Our Specialties</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="specialties-content">
+                <div class="specialty-card" data-aos="flip-left">
+                    <div class="specialty-number">01</div>
+                    <h3>Underground Tandoor</h3>
+                    <p>Traditional underground cooking method that locks in flavors and moisture</p>
+                </div>
+                <div class="specialty-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="specialty-number">02</div>
+                    <h3>Premium Spices</h3>
+                    <p>Imported aromatic spices blended in-house for authentic taste</p>
+                </div>
+                <div class="specialty-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="specialty-number">03</div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Daily sourced fresh meat and vegetables for the best quality</p>
+                </div>
+                <div class="specialty-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="specialty-number">04</div>
+                    <h3>Authentic Recipe</h3>
+                    <p>Traditional family recipes passed down through generations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Visit Us Today</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>Location</h3>
+                        <p>Visit our restaurant for an unforgettable dining experience</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h3>Phone</h3>
+                        <p>Call us for reservations and takeaway orders</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🕐</div>
+                        <h3>Hours</h3>
+                        <p>Open Daily<br>11:00 AM - 11:00 PM</p>
+                    </div>
+                </div>
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Reserve Your Table</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" id="guests" placeholder="Number of Guests" min="1" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="datetime-local" id="datetime" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Special Requests (Optional)" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Reserve Now</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.jpg" alt="Mandi Cuisine Logo">
+                    <p>Experience authentic Mandi cuisine</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dera Mandi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
